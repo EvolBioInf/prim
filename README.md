@@ -1,4 +1,4 @@
-# [`prim`](https://owncloud.gwdg.de/index.php/s/qmxDc7CTTKaavbq)
+# [`prim`](https://evolbio.files.academiccloud.de/s/sCzLHA2AAnkyEsS)
 ## Description
 Programs for designing and testing
 primers.
