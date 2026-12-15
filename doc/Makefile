@@ -17,8 +17,8 @@ $(prog)Doc.pdf: $(prog)Doc.tex $(SRC1) $(SRC2)
 	dvips $(prog)Doc -o -q
 	ps2pdf -dALLOWPSTRANSPARENCY $(prog)Doc.ps
 publish: $(prog)Doc.pdf
-	if [ -d /mnt/c/Users/haubold/ownCloud\ -\ haubold@evolbio.mpg.de@owncloud.gwdg.de/docs/ ]; then \
-		cp $(prog)Doc.pdf /mnt/c/Users/haubold/ownCloud\ -\ haubold@evolbio.mpg.de@owncloud.gwdg.de/docs/; \
+	if [ -d ~/WinHome/Nextcloud/ ]; then \
+		cp $(prog)Doc.pdf ~/WinHome/Nextcloud/docs/; \
 	fi
 %.tex: ../*/%.org $(prog)Doc.tex
 	bash ../scripts/org2nw $< | awk -f ../scripts/preWeave.awk | noweave -n -x | sed 's/_test/\\_test/g' > $@
