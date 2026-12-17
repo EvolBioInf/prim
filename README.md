@@ -1,4 +1,4 @@
-# [`prim`](https://evolbio.files.academiccloud.de/gf/k7i24/256838)
+# [`prim`](https://evolbio.files.academiccloud.de/s/8paAifPi9qqGgPF)
 ## Description
 Programs for designing and testing
 primers.
